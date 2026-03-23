@@ -1,4 +1,4 @@
-project member:
+Team member:
 
-- ThuThuy1
-- NguyenThuy2
+- Thu Thuy1.
+- Nguyen Thuy2.
